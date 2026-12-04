@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="A personal introduction for CSD 340 Assignment 2.2">
+    <meta name="keywords" content="HTML, CSS, CSD 340, Bellevue University">
+    <meta name="author" content="Arrington Capehart">
+    <link href="Capehart_Mod2_2.css" rel="stylesheet">
+    <title>CSD 340 Web Development with HTML and CSS</title>
+<script>
+    var firstWord = "Quentin";
+    var secondWord = "Fillory";
+    var thirdWord = "magical elixir";
+    var fourthWord = "wine";
+</script>
+</head>
+<body>
+    <div id="container">
+        <h1>Assignment 9.3: JavaScript - Part 1</h1>
+        <h2>Just Another Day at Brakebills</h2>
+<p>
+    It was supposed to be an ordinary morning at Brakebills, 
+    but nothing was ever ordinary when <span id="word1">________</span> 
+    was involved. A simple spell during class somehow opened a 
+    portal to <span id="word2">________</span>, and suddenly, 
+    attending class seemed like the least of everyone's problems.
+</p>
+
+<p>
+    On the other side of the portal stood a mysterious creature 
+    holding a bottle of <span id="word3">________</span>. 
+    It claimed to know the secret to powerful magic, but its 
+    instructions made absolutely no sense. Of course, that was 
+    pretty normal for Fillory.
+</p>
+
+<p>
+    After several failed spells and questionable decisions, 
+    the group finally managed to return to Brakebills. The only 
+    thing anyone wanted to do was drink <span id="word4">________</span> 
+    and pretend the entire day had never happened. Unfortunately, 
+    there was still homework due in the morning.
+</p>
+
+<p>
+    <button type="button"
+        onclick="document.getElementById('word1').innerHTML = firstWord">
+        Quentin
+    </button>
+
+    <button type="button"
+        onclick="document.getElementById('word2').innerHTML = secondWord">
+        Fillory
+    </button>
+
+    <button type="button"
+        onclick="document.getElementById('word3').innerHTML = thirdWord">
+        Magical Elixir
+    </button>
+
+    <button type="button"
+        onclick="document.getElementById('word4').innerHTML = fourthWord">
+        Wine
+    </button>
+</p>
+
+        <address>
+            <p><a href="https://www.bellevue.edu/">Bellevue University</a></p>
+            <p>1000 Galvin Road South</p>
+            <p>Bellevue, NE 68005</p>
+        </address>
+    </div>
+</body>
+</html>
