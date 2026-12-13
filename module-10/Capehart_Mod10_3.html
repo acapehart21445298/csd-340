@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSD 340 Web Development with HTML and CSS</title>
+<script>
+    function changeImage() {
+        var image = document.getElementById("stitchImage");
+
+        if (image.src.includes("Stitch.png")) {
+            image.src = "images/Arrington.png";
+            image.width = 600;
+        } else {
+            image.src = "images/Stitch.png";
+            image.width = 300;
+        }
+    }
+</script>
+</head>
+
+<body>
+
+    <h1>Assignment 10.3: JavaScript - Part 2</h1>
+
+    <h2>A Little Stitch of Magic</h2>
+
+    <p>Click Stitch to reveal a personalized tropical design.
+        Click again to change him back!</p>
+
+    <img id="stitchImage" src="images/Stitch.png"
+        alt="Stitch" width="300"
+        onclick="changeImage()"
+        style="cursor: pointer;">
+
+</body>
+</html>
