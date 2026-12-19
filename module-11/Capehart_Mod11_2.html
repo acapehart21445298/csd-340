@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSD 340 Web Development with HTML and CSS</title>
+
+    <link rel="stylesheet" href="Capehart_Mod11_2.css">
+
+    <script>
+    var tasks = [];
+
+    function addTask() {
+    var task = document.getElementById("taskInput").value.trim();
+
+    if (task === "") {
+        alert("Please enter a task.");
+    } else {
+        tasks.push(task);
+        alert("Task added: " + task);
+
+        document.getElementById("taskInput").value = "";
+
+        displayTasks();
+    }
+}
+
+function displayTasks() {
+    var list = document.getElementById("taskList");
+
+    list.innerHTML = "";
+
+    for (var i = 0; i < tasks.length; i++) {
+        var item = document.createElement("li");
+        item.textContent = tasks[i];
+        list.appendChild(item);
+    }
+}
+
+function deleteTask() {
+    if (tasks.length === 0) {
+        alert("There are no tasks to delete.");
+    } else {
+        var deletedTask = tasks.pop();
+
+        alert("Task deleted: " + deletedTask);
+
+        displayTasks();
+    }
+}
+
+function sortTasks() {
+    if (tasks.length === 0) {
+        alert("There are no tasks to sort.");
+    } else {
+        tasks.sort();
+
+        alert("Your to-do list has been sorted.");
+
+        displayTasks();
+    }
+}
+</script>
+</head>
+
+<body>
+
+    <h1>Assignment 11.2: JavaScript - Part 3</h1>
+
+    <div class="container">
+
+    <p>Enter a task in the text box and click Add to add it
+        to your list. Click Delete Last Entry to remove the
+        last item, or click Sort to organize your list
+        alphabetically.</p>
+
+<input type="text" id="taskInput" placeholder="Enter a task" aria-label="Enter a task">
+
+<button type="button" class="add" onclick="addTask()">Add</button>
+
+<button type="button" class="delete" onclick="deleteTask()">Delete Last Entry</button>
+
+<button type="button" class="sort" onclick="sortTasks()">Sort</button>
+
+<hr>
+
+<h2>Things To Do</h2>
+
+<ol id="taskList"></ol>
+
+</div>
+
+</body>
+</html>
